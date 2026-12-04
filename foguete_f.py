@@ -1,11 +1,3 @@
-"""
-MISSÃO LUA
-Jogo 2D de gerenciamento de combustível e estágios (Python + Pygame)
-
-Instalação:  pip install pygame
-Execução:    python3 foguete_f.py
-"""
-
 # IMPORTAÇÕES
 import json
 import math
